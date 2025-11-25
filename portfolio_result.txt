@@ -1,0 +1,3 @@
+Portfolio Summary
+{'AAPL': 5, 'TSLA': 2}
+Total Investment Value: 1400
